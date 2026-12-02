@@ -1,20 +1,21 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="w3kiss — Y2K developer profile" />
+<img src="assets/banner.svg" width="100%" alt="w3kiss — distressed black and white profile" />
 
-<p>
-  <a href="https://github.com/W3kiss?tab=repositories"><img src="https://img.shields.io/badge/✦_PROJECTS-OPEN-ff5cde?style=for-the-badge&labelColor=21123f" alt="Projects" /></a>
-  <a href="https://github.com/W3kiss"><img src="https://img.shields.io/badge/GITHUB-W3KISS-8dfaff?style=for-the-badge&labelColor=21123f&logo=github&logoColor=white" alt="GitHub profile" /></a>
-</p>
+<br/>
 
-<h3>✧ Делаю софт, который хочется открыть ещё раз ✧</h3>
-<p>Десктопные приложения, Windows-инструменты и интерфейсы с вниманием к деталям.</p>
+<sub>WINDOWS · DESKTOP · TOOLING</sub>
+
+<h3>Делаю полезные вещи. Оставляю на них следы.</h3>
+
+Разрабатываю десктопные приложения и инструменты для Windows —<br/>
+с вниманием к деталям, интерфейсу и тому, как софт ощущается в руках.
 
 </div>
 
 <br/>
 
-## ✦ Избранные проекты
+## SELECTED WORK / избранные проекты
 
 <a href="https://github.com/W3kiss/cloud"><img src="assets/setup-hub.svg" width="100%" alt="Setup Hub — набор инструментов для настройки Windows" /></a>
 
@@ -22,26 +23,26 @@
 
 <a href="https://github.com/W3kiss/fork_zapret"><img src="assets/fork-zapret.svg" width="100%" alt="Fork Zapret — лаунчер для zapret" /></a>
 
-## ✧ Арсенал
+## TOOLBOX / инструменты
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Rust-ffcc85?style=for-the-badge&logo=rust&logoColor=24123f&labelColor=251640" alt="Rust" />
-  <img src="https://img.shields.io/badge/Tauri-8dfaff?style=for-the-badge&logo=tauri&logoColor=24123f&labelColor=251640" alt="Tauri" />
-  <img src="https://img.shields.io/badge/Svelte-ff8bdf?style=for-the-badge&logo=svelte&logoColor=24123f&labelColor=251640" alt="Svelte" />
-  <img src="https://img.shields.io/badge/TypeScript-9bb4ff?style=for-the-badge&logo=typescript&logoColor=24123f&labelColor=251640" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PowerShell-d5ff64?style=for-the-badge&logo=powershell&logoColor=24123f&labelColor=251640" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Windows-8dfaff?style=for-the-badge&logo=windows&logoColor=24123f&labelColor=251640" alt="Windows" />
+  <img src="https://img.shields.io/badge/Rust-4a4a4a?style=for-the-badge&logo=rust&logoColor=fff&labelColor=111" alt="Rust" />
+  <img src="https://img.shields.io/badge/Tauri-555?style=for-the-badge&logo=tauri&logoColor=fff&labelColor=111" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Svelte-4a4a4a?style=for-the-badge&logo=svelte&logoColor=fff&labelColor=111" alt="Svelte" />
+  <img src="https://img.shields.io/badge/TypeScript-555?style=for-the-badge&logo=typescript&logoColor=fff&labelColor=111" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PowerShell-4a4a4a?style=for-the-badge&logo=powershell&logoColor=fff&labelColor=111" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Windows-555?style=for-the-badge&logo=windows&logoColor=fff&labelColor=111" alt="Windows" />
 </div>
 
-## ✦ Статистика
+## CONTRIBUTION LOG / активность
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=W3kiss&show_icons=true&hide_border=true&bg_color=160f2e&title_color=ff72df&text_color=e4dafa&icon_color=75f5ff&ring_color=d5ff64&border_radius=18&locale=ru" alt="Статистика GitHub" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=W3kiss&layout=compact&hide_border=true&bg_color=160f2e&title_color=ff72df&text_color=e4dafa&border_radius=18&locale=ru" alt="Часто используемые языки" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=W3kiss&show_icons=true&hide_border=true&bg_color=111111&title_color=eeeeee&text_color=b7b7b7&icon_color=ffffff&ring_color=dddddd&border_radius=4&locale=ru" alt="Статистика GitHub" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=W3kiss&layout=compact&hide_border=true&bg_color=111111&title_color=eeeeee&text_color=b7b7b7&border_radius=4&locale=ru" alt="Часто используемые языки" />
 
   <br/>
 
-  <img src="https://streak-stats.demolab.com?user=W3kiss&hide_border=true&border_radius=18&background=160F2E&ring=D5FF64&fire=FF72DF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8DFAFF&sideLabels=E4DAFA&dates=A99BC6&stroke=49356B&locale=ru" width="720" alt="Серия вкладов на GitHub" />
+  <img src="https://streak-stats.demolab.com?user=W3kiss&hide_border=true&border_radius=4&background=111111&ring=EEEEEE&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=DDDDDD&sideLabels=B7B7B7&dates=777777&stroke=444444&locale=ru" width="720" alt="Серия вкладов на GitHub" />
 
   <br/><br/>
 
@@ -52,5 +53,5 @@
   </picture>
 </div>
 
-<div align="center"><sub>✧ спасибо, что заглянул ✧</sub></div>
+<div align="center"><sub>BLACK INK · WHITE PAPER · BUILT TO BE USED</sub></div>
 
