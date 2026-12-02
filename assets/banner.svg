@@ -1,37 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">w3kiss — developer profile</title>
-  <desc id="desc">A dark, atmospheric banner for a developer building Windows apps and practical software tools.</desc>
+  <title id="title">w3kiss — Y2K developer profile</title><desc id="desc">Chrome, neon and early 2000s interface inspired developer banner.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080b14"/><stop offset=".55" stop-color="#101326"/><stop offset="1" stop-color="#17112b"/></linearGradient>
-    <linearGradient id="headline" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset=".62" stop-color="#d8e2ff"/><stop offset="1" stop-color="#9d8cff"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6de5d1"/><stop offset="1" stop-color="#9d8cff"/></linearGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#7664ff" stop-opacity=".27"/><stop offset="1" stop-color="#7664ff" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c2caff" stroke-opacity=".055"/></pattern>
-    <clipPath id="frame"><rect width="1200" height="360" rx="26"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100a2e"/><stop offset=".52" stop-color="#342064"/><stop offset="1" stop-color="#111c48"/></linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".22" stop-color="#b9fdff"/><stop offset=".43" stop-color="#7586df"/><stop offset=".58" stop-color="#fff0ff"/><stop offset=".79" stop-color="#b8a2ec"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff52d9"/><stop offset="1" stop-color="#9f55ff"/></linearGradient>
+    <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6cffff"/><stop offset="1" stop-color="#78a3ff"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#ff6be9" stop-opacity=".5"/><stop offset="1" stop-color="#ff6be9" stop-opacity="0"/></radialGradient>
+    <pattern id="mesh" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#d7ceff" stroke-opacity=".08"/></pattern>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="clip"><rect width="1200" height="360" rx="25"/></clipPath>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="360" fill="url(#grid)"/>
-    <ellipse cx="1010" cy="170" rx="360" ry="300" fill="url(#glow)"/>
-    <path d="M720 0h480v360H840c110-76 147-175 89-252C880 47 800 29 720 0Z" fill="#17172d" opacity=".58"/>
-    <path d="M0 315c195-44 367-42 545 9 77 22 136 30 205 36H0Z" fill="#111629" opacity=".9"/>
-    <g fill="#e9edff" opacity=".64"><circle cx="822" cy="70" r="1.5"/><circle cx="1090" cy="93" r="1"/><circle cx="754" cy="236" r="1"/><circle cx="1144" cy="275" r="1.5"/><circle cx="1002" cy="45" r="1.2"/><circle cx="884" cy="299" r="1"/><circle cx="1160" cy="150" r="1"/><circle cx="940" cy="326" r="1.4"/></g>
-    <text x="84" y="78" fill="#75e5d4" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3.3">DEVELOPER PROFILE / 001</text>
-    <text x="78" y="196" fill="url(#headline)" font-family="Segoe UI,Arial,sans-serif" font-size="100" font-weight="800" letter-spacing="-5">w3kiss</text>
-    <rect x="85" y="221" width="42" height="3" rx="1.5" fill="url(#accent)"/>
-    <text x="85" y="255" fill="#e5e7f2" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Building desktop apps &amp; useful tools for Windows.</text>
-    <text x="85" y="309" fill="#a5abc1" font-family="Consolas,monospace" font-size="13" letter-spacing="1.5">RUST · SVELTE · TAURI · POWERSHELL</text>
-    <g transform="translate(816 51)">
-      <rect width="308" height="258" rx="18" fill="#0b0d19" fill-opacity=".72" stroke="#d8dcff" stroke-opacity=".18"/><path d="M0 48h308" stroke="#d8dcff" stroke-opacity=".14"/>
-      <circle cx="24" cy="24" r="4" fill="#ff7f9f"/><circle cx="40" cy="24" r="4" fill="#ffc76d"/><circle cx="56" cy="24" r="4" fill="#71e2c7"/>
-      <text x="24" y="84" fill="#8f96b0" font-family="Consolas,monospace" font-size="11" letter-spacing="1.4">WORKSPACE / W3KISS</text>
-      <text x="24" y="124" fill="#f3f4ff" font-family="Consolas,monospace" font-size="22" font-weight="700">ship useful things</text>
-      <text x="24" y="153" fill="#9ca3bc" font-family="Consolas,monospace" font-size="13">&gt; crafting the next build</text>
-      <rect x="24" y="182" width="260" height="1" fill="#d8dcff" opacity=".13"/>
-      <text x="24" y="211" fill="#71e2c7" font-family="Consolas,monospace" font-size="12">STATUS</text>
-      <text x="284" y="211" text-anchor="end" fill="#e2e4f2" font-family="Consolas,monospace" font-size="12">READY TO BUILD</text>
-      <rect x="24" y="229" width="260" height="5" rx="2.5" fill="#25283b"/><rect x="24" y="229" width="174" height="5" rx="2.5" fill="url(#accent)"/>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="360" fill="url(#mesh)"/><ellipse cx="900" cy="178" rx="350" ry="260" fill="url(#halo)"/>
+    <circle cx="1010" cy="178" r="140" fill="none" stroke="url(#aqua)" stroke-opacity=".62" stroke-width="2"/><circle cx="1010" cy="178" r="112" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="1" stroke-dasharray="3 8"/>
+    <ellipse cx="1010" cy="178" rx="168" ry="58" transform="rotate(-28 1010 178)" fill="none" stroke="url(#pink)" stroke-width="3" opacity=".8"/>
+    <path d="M1010 16l8 24 24 8-24 8-8 24-8-24-24-8 24-8zM1136 101l5 14 14 5-14 5-5 14-5-14-14-5 14-5zM866 258l6 17 17 6-17 6-6 17-6-17-17-6 17-6z" fill="#d5ff64"/>
+    <g fill="#f8eaff"><circle cx="821" cy="92" r="2"/><circle cx="1164" cy="245" r="2"/><circle cx="1072" cy="55" r="1.6"/><circle cx="933" cy="302" r="1.5"/><circle cx="792" cy="204" r="1.5"/><circle cx="1142" cy="61" r="1"/></g>
+    <text x="75" y="70" fill="#d5ff64" font-family="Consolas,monospace" font-size="13" font-weight="700" letter-spacing="3">✦  DIGITAL DREAMS / 2000s EDITION  ✦</text>
+    <text x="66" y="190" fill="#110a30" stroke="#09051c" stroke-width="10" stroke-linejoin="round" font-family="Arial,sans-serif" font-size="112" font-weight="900" letter-spacing="-7">w3kiss</text>
+    <text x="66" y="190" fill="url(#chrome)" font-family="Arial,sans-serif" font-size="112" font-weight="900" letter-spacing="-7">w3kiss</text>
+    <path d="M76 211h415" stroke="url(#aqua)" stroke-width="3"/><path d="M76 218h295" stroke="#ff72dc" stroke-width="1" opacity=".9"/>
+    <text x="78" y="259" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700">Building desktop apps &amp; useful tools for Windows.</text>
+    <g transform="translate(77 289)"><rect width="310" height="33" rx="16.5" fill="#100c2b" stroke="#9afcff" stroke-opacity=".72"/><circle cx="18" cy="16.5" r="5" fill="#d5ff64"/><text x="33" y="21" fill="#d9d4ef" font-family="Consolas,monospace" font-size="12" letter-spacing="1">RUST  /  SVELTE  /  TAURI</text></g>
+    <g transform="translate(813 48) rotate(4 165 120)" filter="url(#shadow)">
+      <rect width="324" height="236" rx="19" fill="#1a1241" stroke="#f5ebff" stroke-opacity=".8" stroke-width="2"/>
+      <rect x="7" y="7" width="310" height="31" rx="12" fill="url(#pink)"/><circle cx="23" cy="22" r="4" fill="#fff"/><circle cx="38" cy="22" r="4" fill="#fff" opacity=".76"/><circle cx="53" cy="22" r="4" fill="#fff" opacity=".55"/>
+      <text x="73" y="26" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">W3KISS.EXE  —  READY</text>
+      <rect x="18" y="54" width="288" height="160" rx="12" fill="#0e0a27" stroke="#81eaff" stroke-opacity=".5"/>
+      <text x="38" y="88" fill="#d5ff64" font-family="Consolas,monospace" font-size="12">NOW LOADING...</text>
+      <text x="38" y="123" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="800">your next favorite</text>
+      <text x="38" y="150" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="800">Windows tool</text>
+      <rect x="38" y="174" width="226" height="7" rx="3.5" fill="#30245c"/><rect x="38" y="174" width="180" height="7" rx="3.5" fill="url(#aqua)"/>
     </g>
-    <rect x=".5" y=".5" width="1199" height="359" rx="25.5" fill="none" stroke="#cbd2ff" stroke-opacity=".2"/>
+    <path d="M0 344h1200" stroke="#ff6bdf" stroke-width="3"/><rect x=".5" y=".5" width="1199" height="359" rx="24.5" fill="none" stroke="#fff" stroke-opacity=".42"/>
   </g>
 </svg>
 
