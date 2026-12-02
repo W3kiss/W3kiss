@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="w3kiss — distressed black and white profile" />
+<img src="https://raw.githubusercontent.com/W3kiss/W3kiss/39b56f285dbe4ced4b20eaa44a6db34a997f50cd/assets/banner.svg" width="100%" alt="w3kiss — distressed black and white profile" />
 
 <br/>
 
@@ -17,11 +17,11 @@
 
 ## SELECTED WORK / избранные проекты
 
-<a href="https://github.com/W3kiss/cloud"><img src="assets/setup-hub.svg" width="100%" alt="Setup Hub — набор инструментов для настройки Windows" /></a>
+<a href="https://github.com/W3kiss/cloud"><img src="https://raw.githubusercontent.com/W3kiss/W3kiss/39b56f285dbe4ced4b20eaa44a6db34a997f50cd/assets/setup-hub.svg" width="100%" alt="Setup Hub — набор инструментов для настройки Windows" /></a>
 
-<a href="https://github.com/W3kiss/TubeExtract"><img src="assets/tubeextract.svg" width="100%" alt="TubeExtract — загрузчик видео и музыки" /></a>
+<a href="https://github.com/W3kiss/TubeExtract"><img src="https://raw.githubusercontent.com/W3kiss/W3kiss/39b56f285dbe4ced4b20eaa44a6db34a997f50cd/assets/tubeextract.svg" width="100%" alt="TubeExtract — загрузчик видео и музыки" /></a>
 
-<a href="https://github.com/W3kiss/fork_zapret"><img src="assets/fork-zapret.svg" width="100%" alt="Fork Zapret — лаунчер для zapret" /></a>
+<a href="https://github.com/W3kiss/fork_zapret"><img src="https://raw.githubusercontent.com/W3kiss/W3kiss/39b56f285dbe4ced4b20eaa44a6db34a997f50cd/assets/fork-zapret.svg" width="100%" alt="Fork Zapret — лаунчер для zapret" /></a>
 
 ## TOOLBOX / инструменты
 
